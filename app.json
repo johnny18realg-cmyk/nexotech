@@ -14,7 +14,7 @@
       "package": "com.lil_johnny_11.NexoTech"
     },
     "web": {
-      "output": "server",
+      "output": "static",
       "favicon": "./assets/images/favicon.png"
     },
     "plugins": [

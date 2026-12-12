@@ -130,6 +130,10 @@ export default function CrudProductos() {
     >
       <View style={styles.container}>
         <Text style={styles.titulo}>Gestión de Productos</Text>
+        <Text style={styles.text}>
+          En este módulo, podemos administrar los productos. Podemos gestionar
+          el registro, la actualización, la eliminación y busqueda de productos.
+        </Text>
 
         <View style={styles.card}>
           <View style={styles.inputContainer}>
@@ -317,5 +321,11 @@ const styles = StyleSheet.create({
     color: "#FFFFFF",
     fontSize: 16,
     marginBottom: 6,
+  },
+  text: {
+    fontSize: 16,
+    color: "#CBD5E1",
+    lineHeight: 24,
+    marginBottom: 20,
   },
 });

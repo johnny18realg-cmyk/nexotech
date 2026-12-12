@@ -92,7 +92,6 @@ export default function Login() {
           </View>
         </View>
 
-        {/* Olvidar Password */}
         <View style={styles.olvidarContainer}>
           <TouchableOpacity
             onPress={() => aviso("Solicita el restablecimiento de tu cuenta")}
@@ -101,7 +100,6 @@ export default function Login() {
           </TouchableOpacity>
         </View>
 
-        {/* Botón Login */}
         <TouchableOpacity
           style={[styles.loginButton, loading && styles.loginButtonDisabled]}
           onPress={handleSignin}
@@ -112,8 +110,6 @@ export default function Login() {
           </Text>
         </TouchableOpacity>
 
-        {/* SignUp */}
-        {/* SignUp */}
         <View style={styles.signupGroup}>
           <Text style={styles.signupHint}>¿No tienes cuenta? </Text>
           <TouchableOpacity onPress={() => router.push("/signup")}>

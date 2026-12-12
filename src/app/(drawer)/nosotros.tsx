@@ -19,10 +19,10 @@ export default function NosotrosScreen() {
       <View style={styles.container}>
         <Text style={styles.titulo}>Sobre NexoTech</Text>
         <Text style={styles.text}>
-          NexoTech nace con el objetivo de acercar productos tecnológicos
-          útiles, modernos y confiables a las personas y proyectos que buscan
-          rendir mejor. Cuidamos cada detalle de la experiencia para que
-          encontrar lo que necesitas sea rápido, claro y seguro.
+          Somos una compañía nace con el objetivo de acercar productos
+          tecnológicos útiles, modernos y confiables a las personas y proyectos
+          que buscan rendir mejor. Cuidamos cada detalle de la experiencia para
+          que encontrar lo que necesitas sea rápido, claro y seguro.
         </Text>
         <Image
           source={require("../../../assets/images/nosotros.png")}
@@ -76,7 +76,6 @@ export default function NosotrosScreen() {
 
         <Text style={styles.sub}>Acerca de los creadores</Text>
 
-        {/* Creador 1: Johnny */}
         <View style={styles.cuadro}>
           <Text style={styles.creador}>Johnny Ruffasto</Text>
           <View style={styles.seccionFila}>

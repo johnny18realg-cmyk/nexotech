@@ -26,11 +26,10 @@ export default function InicioScreen() {
       showsVerticalScrollIndicator={false}
     >
       <View style={styles.container}>
-        {/* 1. Bienvenida y portada */}
         <Text style={styles.titulo}>Bienvenido a NexoTech</Text>
         <Text style={styles.subtitulo}>
-          Tu espacio tecnológico para gestionar productos, conocer nuestro
-          equipo y mantenerte conectado.
+          En este módulo vas a poder encontrar atajos hacia otras opciones y
+          además iformación adicional sobre el proyecto.
         </Text>
 
         <Image
@@ -60,13 +59,28 @@ export default function InicioScreen() {
           <Text style={styles.textoBoton}>Contactos</Text>
         </TouchableOpacity>
 
-        {/* 3. Botón de bienvenida más abajo */}
         <TouchableOpacity
           style={styles.botonAviso}
           onPress={() => aviso("¡Gracias por usar NexoTech!")}
         >
           <Text style={styles.textoBoton}>Bienvenido</Text>
         </TouchableOpacity>
+
+        <View style={styles.card}>
+          <Image
+            source={require("../../../assets/images/idat.png")}
+            style={styles.logoIdat}
+            resizeMode="contain"
+          />
+          <Text style={styles.subtitulo}>
+            Creado por: Johnny Ruffasto Aguirre y Job Valdez Escobar.
+          </Text>
+          <Text style={styles.subtitulo}>Instituto: IDAT.</Text>
+          <Text style={styles.subtitulo}>
+            Curso: Desarrollo de aplicaciones móviles.
+          </Text>
+          <Text style={styles.año}>2026</Text>
+        </View>
       </View>
     </ScrollView>
   );
@@ -104,6 +118,12 @@ const styles = StyleSheet.create({
     alignSelf: "center",
     marginBottom: 20,
   },
+  logoIdat: {
+    width: 280,
+    height: 160,
+    alignSelf: "center",
+    marginBottom: 12,
+  },
   botonAtajo: {
     backgroundColor: "#0F172A",
     borderWidth: 1,
@@ -126,5 +146,19 @@ const styles = StyleSheet.create({
     color: "#FFFFFF",
     fontSize: 15,
     fontWeight: "700",
+  },
+  card: {
+    backgroundColor: "#0F172A",
+    borderRadius: 16,
+    padding: 18,
+    marginTop: 20,
+  },
+  año: {
+    fontWeight: "bold",
+    textAlign: "center",
+    fontSize: 16,
+    color: "#CBD5E1",
+    lineHeight: 24,
+    marginBottom: 16,
   },
 });
